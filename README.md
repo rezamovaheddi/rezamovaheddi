@@ -7,7 +7,7 @@
  <a href="https://www.linkedin.com/in/reza-movahedi-8a7a22383/" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
   </a>
-  <a href="https://t.me/rezamo0666" target="_blank">
+  <a href="https://t.me/rezamovahediir007" target="_blank">
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/telegram/default.svg" width="52" height="40" alt="telegram logo"  />
   </a>
   <a href="https://instagram.com/reza_m__8" target="_blank">
@@ -30,6 +30,6 @@
 <div align="center">
 <a href="https://github.com/rezamovaheddi">
 <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rezamovaheddi&theme=onedark" height="180em" /> <br/><br/>
-<img src="https://github-readme-streak-stats.herokuapp.com?user=itsamirdev&theme=one-dark-pro&fire=EB197C&border=EBDD83&ring=EBB250" height="180em" /> <br/><br/>
+<img src="https://github-readme-streak-stats.herokuapp.com?user=rezamovaheddi&theme=one-dark-pro&fire=EB197C&border=EBDD83&ring=EBB250" height="180em" /> <br/><br/>
 <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=rezamovaheddiv&theme=onedark" height="180em" />&nbsp;&nbsp;&nbsp;<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rezamovaheddi&langs_count=8&theme=onedark" alt=itsamirdev /></a>
 </div>
