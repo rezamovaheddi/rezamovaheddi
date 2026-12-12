@@ -28,8 +28,8 @@
 
 <h2>  <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f680/512.gif" alt="🚀" width="32" > &nbsp; 𝑺𝒕𝒂𝒕𝒊𝒄𝒔 </h2>
 <div align="center">
-<a href="https://github.com/rezamovahedidev">
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rezamovahedidev&theme=onedark" height="180em" /> <br/><br/>
+<a href="https://github.com/rezamovaheddi">
+<img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rezamovaheddi&theme=onedark" height="180em" /> <br/><br/>
 <img src="https://github-readme-streak-stats.herokuapp.com?user=itsamirdev&theme=one-dark-pro&fire=EB197C&border=EBDD83&ring=EBB250" height="180em" /> <br/><br/>
-<img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=rezamovahedidev&theme=onedark" height="180em" />&nbsp;&nbsp;&nbsp;<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rezamovahedidev&langs_count=8&theme=onedark" alt=itsamirdev /></a>
+<img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=rezamovaheddiv&theme=onedark" height="180em" />&nbsp;&nbsp;&nbsp;<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rezamovaheddi&langs_count=8&theme=onedark" alt=itsamirdev /></a>
 </div>
